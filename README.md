@@ -25,6 +25,6 @@ Android 8 or newer and a Synology NAS with DSM 7 or newer. Phone alerts need DSM
 
 <div align="center">
 
-<sub><a href="https://labs.morcatt.com/cattdeck/">labs.morcatt.com</a> · Not made or endorsed by Synology Inc.</sub>
+<sub><a href="https://labs.morcatt.com/cattdeck/">labs.morcatt.com</a> · <a href="https://t.me/morcattlabs">News on Telegram</a> · Not made or endorsed by Synology Inc.</sub>
 
 </div>

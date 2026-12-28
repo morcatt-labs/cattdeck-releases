@@ -23,6 +23,16 @@ Android 8 or newer and a Synology NAS with DSM 7 or newer. Phone alerts need DSM
 - **Two-factor sign-in** for every administrator on the NAS.
 - **NAS security** as the first screen to open. It shows what to fix first.
 
+### Security and privacy
+
+- The app connects to your NAS over encrypted connections only: HTTPS, and SSH for the terminal.
+- Your password is stored encrypted on the phone. You can lock the app with your fingerprint. Two-factor sign-in works.
+- No access to your contacts, location or camera. It sees only the files you choose. No ads, no analytics.
+- Your sign-in and files go to your NAS, not to us. With QuickConnect, Synology helps make the connection.
+- The app also downloads the lists used by the security check.
+- Phone alerts are off until you turn them on. Their text then passes through our server (alerte.morcatt.com) and Google.
+- The source code is not public, and there has been no independent audit.
+
 <div align="center">
 
 <sub><a href="https://labs.morcatt.com/cattdeck/">labs.morcatt.com</a> · <a href="https://t.me/morcattlabs">News on Telegram</a> · Not made or endorsed by Synology Inc.</sub>

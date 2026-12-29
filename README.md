@@ -33,6 +33,20 @@ Android 8 or newer and a Synology NAS with DSM 7 or newer. Phone alerts need DSM
 - Phone alerts are off until you turn them on. Their text then passes through our server (alerte.morcatt.com) and Google.
 - The source code is not public, and there has been no independent audit.
 
+### Official downloads
+
+- Cattdeck is published only on Google Play and on this page.
+- It is free. If you paid for it, it did not come from us.
+- APK signing certificate (SHA-256): `63:5A:6A:ED:09:80:16:6A:BD:78:0F:64:E7:39:DB:D3:C8:A7:7A:8C:4E:EA:65:AE:1B:DB:AF:B6:EA:5F:32:3A`
+
+### Terms of use
+
+- © Morcatt Labs. All rights reserved.
+- You may install and use Cattdeck for free, at home or at work, and inspect it to check what it does.
+- Without our written permission you may not sell it, modify it, redistribute it, add ads or payments to it, or collect money for it.
+- The Cattdeck name, logo and cat belong to Morcatt Labs.
+- Nothing here limits rights given to you by law. Third-party components keep their own licenses.
+
 <div align="center">
 
 <sub><a href="https://labs.morcatt.com/cattdeck/">labs.morcatt.com</a> · <a href="https://t.me/morcattlabs">News on Telegram</a> · Not made or endorsed by Synology Inc.</sub>

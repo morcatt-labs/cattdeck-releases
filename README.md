@@ -4,6 +4,8 @@
 
 <a href="https://play.google.com/store/apps/details?id=labs.morcatt.cattdeck"><img src="images/google-play.png" width="220" alt="Get it on Google Play"></a>&nbsp;&nbsp;<a href="https://github.com/morcatt-labs/cattdeck-releases/releases/latest"><img src="images/apk.png" width="220" alt="Download the APK"></a>
 
+**We recommend installing from Google Play.** Updates come automatically. The APK has the same signature.
+
 </div>
 
 ### Install
@@ -18,7 +20,6 @@ Android 8 or newer and a Synology NAS with DSM 7 or newer. Phone alerts need DSM
 
 ### We recommend
 
-- **Google Play** if you want automatic updates. Both versions have the same signature.
 - **A VPN such as Tailscale** when you're away, instead of opening ports in your router.
 - **Two-factor sign-in** for every administrator on the NAS.
 - **NAS security** as the first screen to open. It shows what to fix first.
